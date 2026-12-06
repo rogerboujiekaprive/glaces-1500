@@ -8,11 +8,11 @@
 <meta property="og:site_name" content="Les Délices de Stella">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:url" content="https://glaces1500.141-94-77-23.sslip.io/">
+<meta property="og:url" content="https://glace1000.141-94-77-23.sslip.io/">
 <meta property="og:title" content="Glaces crémeuses : la formation vidéo à 1 000 FCFA">
 <meta property="og:description" content="Saison sèche, Noël, congés : 8 vidéos pas à pas pour fabriquer des glaces crémeuses et lancer votre activité depuis chez vous. 1 000 FCFA au lieu de 25 000 FCFA.">
-<meta property="og:image" content="https://glaces1500.141-94-77-23.sslip.io/img/og.jpg">
-<meta property="og:image:secure_url" content="https://glaces1500.141-94-77-23.sslip.io/img/og.jpg">
+<meta property="og:image" content="https://glace1000.141-94-77-23.sslip.io/img/og.jpg">
+<meta property="og:image:secure_url" content="https://glace1000.141-94-77-23.sslip.io/img/og.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -20,7 +20,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Glaces crémeuses : la formation vidéo à 1 000 FCFA">
 <meta name="twitter:description" content="La formation vidéo à 1 000 FCFA : 8 vidéos pas à pas pour fabriquer des glaces crémeuses et lancer votre activité depuis chez vous.">
-<meta name="twitter:image" content="https://glaces1500.141-94-77-23.sslip.io/img/og.jpg">
+<meta name="twitter:image" content="https://glace1000.141-94-77-23.sslip.io/img/og.jpg">
 <meta name="theme-color" content="#17090f">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -786,6 +786,36 @@ html[data-theme=light] .pr .save,html[data-theme=light] .cd div{color:#ffc2d6}
 html[data-theme=light] .reel figure,html[data-theme=light] .msgs figure{border-color:rgba(120,30,60,.14)}
 .reel{scroll-behavior:smooth}
 .reel.auto{scroll-behavior:auto}
+
+/* entête : fond photos des glaces, zoom lent + fondu */
+.hero2{padding-top:0!important}
+.hintro{position:relative;isolation:isolate;overflow:hidden;padding:clamp(48px,7vw,90px) 0 clamp(56px,7vw,90px);margin-bottom:clamp(28px,4vw,48px);
+ --bg:#130c07;--ink:#f7efe3;--cream:#fff4e2;--mut:#e6d8c4;--gold:#ffb81c;--gold2:#ffd36a;color:var(--ink)}
+.hintro .wrap{position:relative;z-index:2}
+.hbg{position:absolute;inset:0;z-index:0;display:grid;grid-template-columns:repeat(4,1fr);background:#130c07}
+.ht{position:relative;overflow:hidden}
+.ht img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;animation:hkb 18s ease-in-out infinite alternate;will-change:transform}
+.ht img.b{opacity:0;animation:hkb 18s ease-in-out infinite alternate-reverse,hfade 14s ease-in-out infinite}
+.ht.t2 img{animation-delay:-4s}.ht.t2 img.b{animation-delay:-4s,-3.5s}
+.ht.t3 img{animation-delay:-8s}.ht.t3 img.b{animation-delay:-8s,-7s}
+.ht.t4 img{animation-delay:-12s}.ht.t4 img.b{animation-delay:-12s,-10.5s}
+@keyframes hkb{from{transform:scale(1.08) translate(0,0)}to{transform:scale(1.28) translate(-3%,-2%)}}
+@keyframes hfade{0%,38%{opacity:0}50%,88%{opacity:1}100%{opacity:0}}
+.hintro:after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:
+ radial-gradient(70% 60% at 50% 42%,rgba(19,12,7,.7),rgba(19,12,7,.38) 75%),
+ linear-gradient(180deg,rgba(19,12,7,.35),transparent 30%,transparent calc(100% - 70px),var(--page-bg,#130c07))}
+html[data-theme=light] .hintro:after{--page-bg:#fbf6ec}
+.hintro h1,.hintro .lead,.hintro .stars p{text-shadow:0 2px 18px rgba(0,0,0,.65)}
+.hintro .lead{color:#f3e7d6}
+.hintro .pill{background:rgba(19,12,7,.55);border-color:rgba(255,211,106,.5);color:#ffd36a;backdrop-filter:blur(6px)}
+.hintro .px .old{color:#d9c8b2}
+.hintro .lnk{color:#ffd36a}
+@media(max-width:760px){
+ .hbg{grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr}
+ .hintro{padding-top:34px}
+ .hintro:after{background:linear-gradient(180deg,rgba(19,12,7,.5),rgba(19,12,7,.64) 40%,rgba(19,12,7,.64) calc(100% - 80px),var(--page-bg,#130c07))}
+}
+@media(prefers-reduced-motion:reduce){.ht img{animation:none}.ht img.b{display:none}}
 </style>
 </head>
 <body>
@@ -810,6 +840,8 @@ html[data-theme=light] .reel figure,html[data-theme=light] .msgs figure{border-c
 <main id="top">
 <!-- HERO -->
 <section class="hero2">
+  <div class="hintro">
+  <div class="hbg" aria-hidden="true"><div class="ht t1"><img loading="lazy" decoding="async" src="img/g1.webp" alt=""><img class="b" src="img/h1.webp" alt=""></div><div class="ht t2"><img loading="lazy" decoding="async" src="img/g3.webp" alt=""><img class="b" src="img/g5.webp" alt=""></div><div class="ht t3"><img loading="lazy" decoding="async" src="img/g4.webp" alt=""><img class="b" src="img/h2.webp" alt=""></div><div class="ht t4"><img loading="lazy" decoding="async" src="img/g11.webp" alt=""><img class="b" src="img/g2.webp" alt=""></div></div>
   <div class="wrap center">
     <span class="pill"><i></i>☀️ Saison sèche &amp; fêtes : la saison des glaces</span>
     <h1>Fabriquez des glaces crémeuses et <em>vendez-les</em> toute la saison sèche.</h1>
@@ -830,6 +862,7 @@ html[data-theme=light] .reel figure,html[data-theme=light] .msgs figure{border-c
       <div class="avs"><img loading="lazy" decoding="async" src="img/av1.webp" alt=""><img loading="lazy" decoding="async" src="img/av2.webp" alt=""><img loading="lazy" decoding="async" src="img/av3.webp" alt=""><img loading="lazy" decoding="async" src="img/av4.webp" alt=""><img loading="lazy" decoding="async" src="img/av5.webp" alt=""><span>435+</span></div>
       <p style="text-align:left"><b>435+ achats</b> de cette formation sur la boutique<br>et un groupe WhatsApp de plus de 200 membres</p>
     </div>
+  </div>
   </div>
   <div class="wrap">
     <div class="vid" id="vid">
