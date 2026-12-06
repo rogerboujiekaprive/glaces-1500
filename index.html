@@ -816,6 +816,15 @@ html[data-theme=light] .hintro:after{--page-bg:#fbf6ec}
  .hintro:after{background:linear-gradient(180deg,rgba(19,12,7,.5),rgba(19,12,7,.64) 40%,rgba(19,12,7,.64) calc(100% - 80px),var(--page-bg,#130c07))}
 }
 @media(prefers-reduced-motion:reduce){.ht img{animation:none}.ht img.b{display:none}}
+/* lisibilité : photos atténuées + dégradé sombre qui monte depuis le bas */
+.ht img{opacity:.42}
+.ht img.b{opacity:0}
+@keyframes hfade{0%,38%{opacity:0}50%,88%{opacity:.42}100%{opacity:0}}
+.hintro:after,html[data-theme=light] .hintro:after{background:
+ linear-gradient(0deg,#130c07 0%,rgba(19,12,7,.94) 22%,rgba(19,12,7,.8) 50%,rgba(19,12,7,.6) 80%,rgba(19,12,7,.5) 100%),
+ radial-gradient(70% 55% at 50% 40%,rgba(19,12,7,.55),transparent 80%)}
+@media(max-width:760px){.hintro:after,html[data-theme=light] .hintro:after{background:
+ linear-gradient(0deg,#130c07 0%,rgba(19,12,7,.95) 25%,rgba(19,12,7,.82) 55%,rgba(19,12,7,.66) 85%,rgba(19,12,7,.58) 100%)}}
 </style>
 </head>
 <body>
