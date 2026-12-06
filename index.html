@@ -834,6 +834,20 @@ html[data-theme=light] .hintro:after{--page-bg:#fbf6ec}
  linear-gradient(0deg,#2a0718 0%,rgba(52,9,31,.96) 25%,rgba(74,13,44,.85) 55%,rgba(96,18,58,.74) 85%,rgba(104,20,62,.7) 100%)}
 @media(max-width:760px){.hintro:after,html[data-theme=light] .hintro:after{background:
  linear-gradient(0deg,#2a0718 0%,rgba(52,9,31,.96) 25%,rgba(74,13,44,.86) 55%,rgba(96,18,58,.76) 85%,rgba(104,20,62,.72) 100%)}}
+/* entête : blanc pur, sans ombres, accents roses au lieu du jaune */
+.hintro{--ink:#fff;--cream:#fff;--mut:#fff;--gold:#ff8fb5;--gold2:#ffc2d6;color:#fff}
+.hintro h1,.hintro .lead,.hintro .stars p,.hintro .px .sub,.hintro .micro{color:#fff;text-shadow:none}
+.hintro *{text-shadow:none!important}
+.hintro h1 em,html[data-theme=light] .hintro h1 em{background:linear-gradient(180deg,#fff 0%,#ffc2d6 45%,#ff5c93 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.hintro .px .pbig,html[data-theme=light] .hintro .px .pbig{background:linear-gradient(180deg,#fff 0%,#ffc2d6 45%,#ff5c93 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:none}
+.hintro .px s.old,html[data-theme=light] .hintro .px s.old{color:#fff;text-decoration-color:#ff5c93}
+.hintro .px .lbl{color:#ffc2d6}
+.hintro .px .off{box-shadow:none}
+.hintro .pill{background:rgba(255,255,255,.08);border-color:rgba(255,143,181,.55);color:#fff}
+.hintro .lnk{color:#fff}
+.hintro .lnk:hover{color:#ffc2d6}
+.hintro h1 em{-webkit-box-decoration-break:clone;box-decoration-break:clone;background-image:linear-gradient(180deg,#fff 10%,#ffb3cd 60%,#ff6f9f 100%)}
+.hintro .px .off{background:radial-gradient(circle at 30% 25%,#ff8fb5,#e8336d)}
 </style>
 </head>
 <body>
