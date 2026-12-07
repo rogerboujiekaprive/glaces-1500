@@ -88,7 +88,7 @@ const LINKS={whatsapp:"https://chat.whatsapp.com/H7TMNssE1eS8phBbZoB6ho?s=cl&p=a
 // Pixel Facebook : seulement la vue de la page (l'événement « Achat » est envoyé par SasPay)
 (()=>{const PIXEL_ID="1348725874135442";if(!/^\d{10,20}$/.test(PIXEL_ID))return;
  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
- fbq('init',PIXEL_ID);fbq('track','PageView');try{if(!localStorage.getItem('glace1000_achat')){fbq('track','Purchase',{value:1000,currency:'XAF',content_name:'Formation Glaces cremeuses',content_type:'product'});localStorage.setItem('glace1000_achat','1')}}catch(e){fbq('track','Purchase',{value:1000,currency:'XAF',content_name:'Formation Glaces cremeuses',content_type:'product'})}})();
+ fbq('init',PIXEL_ID);fbq('track','PageView');try{if(!localStorage.getItem('glace1000_achat')){fbq('track','Purchase',{value:3000,currency:'XAF',content_name:'Formation Glaces cremeuses',content_type:'product'});localStorage.setItem('glace1000_achat','1')}}catch(e){fbq('track','Purchase',{value:3000,currency:'XAF',content_name:'Formation Glaces cremeuses',content_type:'product'})}})();
 </script>
 </body>
 </html>
