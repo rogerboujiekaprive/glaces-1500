@@ -938,13 +938,13 @@ html[data-theme=light] .fx-res{background:rgba(194,24,91,.08)}
 html[data-theme=light] .fx-v{background:none;-webkit-text-fill-color:#c2185b;color:#c2185b}
 .pr .fx{background:rgba(255,255,255,.16);border-color:rgba(255,255,255,.5);color:#fff;margin-top:10px}
 .pr .fx-v{-webkit-text-fill-color:#fff;background:none;color:#fff}
-.tk .fx,.hw .fx{padding:10px 10px 9px;margin:8px 0 10px;color:#3a0d1f;background:rgba(194,24,91,.06);border-color:rgba(194,24,91,.35);box-shadow:none}
-.tk .fx-c,.hw .fx-c{background:#fff;border-color:rgba(194,24,91,.25);padding:4px 9px 4px 4px;font-size:12.5px}
-.tk .fx-c img,.hw .fx-c img{width:22px;height:22px}
-.tk .fx-c.on,.hw .fx-c.on{color:#fff}
-.tk .fx-v,.hw .fx-v{-webkit-text-fill-color:#c2185b;background:none;color:#c2185b}
-.tk .fx-res,.hw .fx-res{background:rgba(194,24,91,.08)}
-.tk .fx-h small,.hw .fx-h small{display:none}
+html[data-theme=light] .tk .fx,html[data-theme=light] .hw .fx{padding:10px 10px 9px;margin:8px 0 10px;color:#3a0d1f;background:rgba(194,24,91,.06);border-color:rgba(194,24,91,.35);box-shadow:none}
+html[data-theme=light] .tk .fx-c,html[data-theme=light] .hw .fx-c{background:#fff;border-color:rgba(194,24,91,.25);padding:4px 9px 4px 4px;font-size:12.5px}
+html[data-theme=light] .tk .fx-c img,html[data-theme=light] .hw .fx-c img{width:22px;height:22px}
+html[data-theme=light] .tk .fx-c.on,html[data-theme=light] .hw .fx-c.on{color:#fff}
+html[data-theme=light] .tk .fx-v,html[data-theme=light] .hw .fx-v{-webkit-text-fill-color:#c2185b;background:none;color:#c2185b}
+html[data-theme=light] .tk .fx-res,html[data-theme=light] .hw .fx-res{background:rgba(194,24,91,.08)}
+html[data-theme=light] .tk .fx-h small,html[data-theme=light] .hw .fx-h small{display:none}
 .fx-st{display:block;font-size:11px}
 .bookhero{display:grid;gap:26px;place-items:center;padding:10px 0 4px}
 .bookhero .bk{width:min(300px,72%);filter:drop-shadow(0 22px 40px rgba(0,0,0,.45));transform:rotate(-2deg);transition:transform .4s}
@@ -970,6 +970,14 @@ html[data-theme=light] .fx-v{background:none;-webkit-text-fill-color:#c2185b;col
 html:not([data-theme=light]) .fx:not(.tk .fx):not(.hw .fx),.pr .fx{color:#fff}
 html:not([data-theme=light]) .fx:not(.tk .fx):not(.hw .fx) :is(.fx-h b,.fx-h small,.fx-cn,.fx-o,.fx-n,.fx-more,.fx-c:not(.on)),.pr .fx :is(.fx-h b,.fx-h small,.fx-cn,.fx-o,.fx-n,.fx-more,.fx-c){color:#fff!important;opacity:1}
 .fx-h small,.fx-n{opacity:.92!important}
+
+/* ticket + guide : fond sombre par défaut → texte blanc ; fond clair seulement en thème clair */
+html:not([data-theme=light]) :is(.tk,.hw) .fx{padding:10px 10px 9px;margin:8px 0 10px;color:#fff;background:rgba(255,255,255,.08);border-color:rgba(255,156,188,.5);box-shadow:none}
+html:not([data-theme=light]) :is(.tk,.hw) .fx :is(.fx-h b,.fx-h small,.fx-cn,.fx-o,.fx-n,.fx-more,.fx-c:not(.on)){color:#fff!important;opacity:1}
+html:not([data-theme=light]) :is(.tk,.hw) .fx-c{padding:4px 9px 4px 4px;font-size:12.5px}
+html:not([data-theme=light]) :is(.tk,.hw) .fx-c img{width:22px;height:22px}
+html:not([data-theme=light]) :is(.tk,.hw) .fx-v{-webkit-text-fill-color:#fff;background:none;color:#fff}
+html:not([data-theme=light]) :is(.tk,.hw) .fx-h small{display:none}
 </style>
 </head>
 <body>
