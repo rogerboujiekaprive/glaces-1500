@@ -978,6 +978,32 @@ html:not([data-theme=light]) :is(.tk,.hw) .fx-c{padding:4px 9px 4px 4px;font-siz
 html:not([data-theme=light]) :is(.tk,.hw) .fx-c img{width:22px;height:22px}
 html:not([data-theme=light]) :is(.tk,.hw) .fx-v{-webkit-text-fill-color:#fff;background:none;color:#fff}
 html:not([data-theme=light]) :is(.tk,.hw) .fx-h small{display:none}
+
+/* ===== cartes transparentes autour de l'eBook ===== */
+.bkstage{position:relative;width:min(100%,400px);display:grid;place-items:center;padding:6px 0}
+.bkstage .bk{width:54%!important;max-width:none}
+.bkc{position:absolute;z-index:3;display:flex;align-items:center;gap:7px;width:44%;padding:7px 9px;border-radius:13px;color:#fff;background:linear-gradient(160deg,rgba(255,255,255,.2),rgba(255,255,255,.07));border:1px solid rgba(255,255,255,.34);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 10px 26px rgba(0,0,0,.3);animation:bkdance 5s ease-in-out infinite;animation-delay:var(--d,0s)}
+.bkc i{flex:none;width:28px;height:28px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-size:15px;background:linear-gradient(160deg,#ff5c93,#c2185b);box-shadow:0 3px 9px rgba(216,27,96,.5)}
+.bkc b{display:block;font:800 11.5px/1.15 var(--f)}
+.bkc small{display:block;margin-top:2px;font:600 9.5px/1.2 var(--f);opacity:.88}
+.bkc.l{left:-4%}.bkc.r{right:-4%}
+.bkc.p1{top:5%}.bkc.p2{top:40%}.bkc.p3{top:75%}
+.bkc.l{--r:-3deg}.bkc.r{--r:3deg}
+@keyframes bkdance{0%,100%{transform:translateY(0) rotate(var(--r,0deg))}25%{transform:translateY(-7px) rotate(calc(var(--r,0deg) + 2deg))}50%{transform:translateY(2px) rotate(calc(var(--r,0deg) - 1.5deg))}75%{transform:translateY(-4px) rotate(calc(var(--r,0deg) + 1deg))}}
+@media(min-width:860px){.bkstage{width:560px}.bkc{width:174px;padding:9px 11px;gap:9px}.bkc i{width:34px;height:34px;font-size:18px}.bkc b{font-size:13px}.bkc small{font-size:11px}.bkc.l{left:-30px}.bkc.r{right:-30px}}
+@media(max-width:520px){.bkc small{display:none}.bkc{padding:6px 8px}.bkc b{font-size:11px}}
+html[data-theme=light] .bkc{color:#3a0d1f;background:linear-gradient(160deg,rgba(255,255,255,.85),rgba(255,255,255,.6));border-color:rgba(194,24,91,.3)}
+@media(prefers-reduced-motion:reduce){.bkc{animation:none}}
+/* réglage : les cartes ne couvrent plus la couverture */
+.bkstage{width:min(100%,460px)}
+.bkstage .bk{width:52%!important}
+.bkc{width:29%;padding:6px 7px;gap:6px}
+.bkc.l{left:-2%}.bkc.r{right:-2%}
+.bkc i{width:24px;height:24px;font-size:13px;border-radius:8px}
+.bkc b{font-size:10.5px}
+@media(max-width:699px){.bkc small{display:none}}
+@media(min-width:700px){.bkc small{display:block}.bkc{width:34%;gap:8px;padding:8px 10px}.bkc i{width:30px;height:30px;font-size:16px}.bkc b{font-size:12px}}
+@media(min-width:860px){.bkstage{width:580px}.bkstage .bk{width:300px!important}.bkc{width:178px}.bkc.l{left:-20px}.bkc.r{right:-20px}}
 </style>
 </head>
 <body>
@@ -1027,7 +1053,7 @@ html:not([data-theme=light]) :is(.tk,.hw) .fx-h small{display:none}
   </div>
   <div class="wrap">
     <div class="bookhero">
-      <div class="bk"><img src="img/cover.webp" srcset="img/cover.webp 1500w, img/cover-4k.webp 3072w" sizes="(min-width:860px) 320px, 72vw" alt="Cover of the eBook Make &amp; Sell Homemade Ice Cream on a Small Budget" width="1500" height="2000" fetchpriority="high"></div>
+      <div class="bkstage"><div class="bk"><img src="img/cover.webp" srcset="img/cover.webp 1500w, img/cover-4k.webp 3072w" sizes="(min-width:860px) 320px, 72vw" alt="Cover of the eBook Make &amp; Sell Homemade Ice Cream on a Small Budget" width="1500" height="2000" fetchpriority="high"></div><div class="bkc l p1" style="--d:0s"><i aria-hidden="true">🍨</i><span><b>Pro recipes</b><small>Easy, delicious &amp; profitable</small></span></div><div class="bkc l p2" style="--d:-1.2s"><i aria-hidden="true">🥣</i><span><b>Easy preparation</b><small>Step-by-step guide</small></span></div><div class="bkc l p3" style="--d:-2.4s"><i aria-hidden="true">⚙️</i><span><b>No machine needed</b><small>Use tools you already have</small></span></div><div class="bkc r p1" style="--d:-0.6s"><i aria-hidden="true">💰</i><span><b>Smart selling</b><small>Turn your skills into profit</small></span></div><div class="bkc r p2" style="--d:-1.8s"><i aria-hidden="true">❄️</i><span><b>Proper storage</b><small>Keep it fresh &amp; safe</small></span></div><div class="bkc r p3" style="--d:-3s"><i aria-hidden="true">🍦</i><span><b>Ice cream in sachets</b><small>Many flavors, great for business</small></span></div></div>
       <ul class="bkl">
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.4 2.8 2.8L16 9.6"/></svg>No expensive machine needed</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8 12.4 2.8 2.8L16 9.6"/></svg>Chocolate, vanilla, strawberry, cookies &amp; cream and more</li>
