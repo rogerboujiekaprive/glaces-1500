@@ -1,0 +1,13 @@
+{
+  "name": "Make & Sell Homemade Ice Cream — eBook",
+  "short_name": "Ice Cream eBook",
+  "description": "eBook: make creamy homemade ice cream without a machine and start selling from home.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#17090f",
+  "theme_color": "#17090f",
+  "icons": [
+    { "src": "favicon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "favicon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
