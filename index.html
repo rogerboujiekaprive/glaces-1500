@@ -1397,8 +1397,8 @@ document.querySelectorAll('details[name="faq"]').forEach(d=>d.addEventListener('
 // ===== Convertisseur de devises : prix de base en FCFA (XAF), taux en direct (open.er-api.com) avec repli =====
 (()=>{
  const BASE=6216,OLD=21754,KEY='ice_fx_cur',KEYR='ice_fx_rates';
- const CUR=[['NGN','Nigeria','₦',0,'ng'],['GHS','Ghana','GH₵',2,'gh'],['KES','Kenya','KSh',0,'ke'],['USD','USA · US dollar','$',2,'us'],['GBP','UK · British pound','£',2,'gb'],['XAF','Cameroon · Central Africa','FCFA',0,'cm'],['XOF','West Africa (UEMOA)','F CFA',0,'ci'],['ZAR','South Africa','R',0,'za'],['UGX','Uganda','USh',0,'ug'],['TZS','Tanzania','TSh',0,'tz'],['EUR','Europe · Euro','€',2,'eu'],['CAD','Canada','C$',2,'ca']];
- const FIRST=5;
+ const CUR=[['XAF','Cameroon · Central Africa','FCFA',0,'cm'],['NGN','Nigeria','₦',0,'ng'],['GHS','Ghana','GH₵',2,'gh'],['KES','Kenya','KSh',0,'ke'],['EUR','Europe · Euro','€',2,'eu'],['USD','USA · US dollar','$',2,'us'],['GBP','UK · British pound','£',2,'gb'],['XOF','West Africa (UEMOA)','F CFA',0,'ci'],['ZAR','South Africa','R',0,'za'],['UGX','Uganda','USh',0,'ug'],['TZS','Tanzania','TSh',0,'tz'],['CAD','Canada','C$',2,'ca']];
+ const FIRST=6;
  // taux de repli (pour 1 FCFA) : NGN et GHS relevés sur la page de paiement de la boutique le 9 déc. 2026, les autres sur open.er-api.com le même jour
  let R={XAF:1,XOF:1,NGN:2.30967,GHS:0.019717,USD:0.001656,GBP:0.001273,EUR:0.001524,KES:0.215356,ZAR:0.028861,UGX:6.778458,TZS:4.385282,CAD:0.00236};
  let live=false,stamp='';
