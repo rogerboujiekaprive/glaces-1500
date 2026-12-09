@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#17090f">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Payment confirmed — Welcome</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#17090f;--card:#2b1320;--line:rgba(255,205,220,.14);--ink:#fff1f5;--mut:#d6b5c1;--gold:#ff5c93;--green:#35c77a;--h:'Bricolage Grotesque',system-ui,sans-serif;--f:'Plus Jakarta Sans',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{min-height:100vh;background:var(--bg);color:var(--ink);font:500 17px/1.6 var(--f);display:grid;place-items:center;padding:24px 16px;position:relative;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;background:radial-gradient(50% 40% at 50% 0%,rgba(255,92,147,.28),transparent 70%),radial-gradient(35% 35% at 10% 90%,rgba(53,199,122,.12),transparent 70%);pointer-events:none}
+.box{position:relative;width:min(560px,100%);background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(28px,5vw,44px);text-align:center;box-shadow:0 40px 100px rgba(0,0,0,.55)}
+.lang{position:absolute;right:16px;top:16px;display:flex;background:rgba(255,255,255,.07);border:1px solid var(--line);border-radius:999px;padding:3px}
+.lang button{border:0;background:transparent;color:var(--mut);font:800 12px var(--f);padding:6px 10px;border-radius:999px;cursor:pointer}
+.lang button.on{background:var(--gold);color:#fff}
+.ok{width:84px;height:84px;margin:6px auto 18px;border-radius:50%;background:rgba(53,199,122,.16);border:2px solid rgba(53,199,122,.55);display:grid;place-items:center;animation:pop .6s cubic-bezier(.2,1.4,.4,1)}
+.ok svg{width:44px;color:var(--green)}
+@keyframes pop{from{transform:scale(.5);opacity:0}to{transform:none;opacity:1}}
+h1{font:800 clamp(28px,5vw,38px)/1.1 var(--h);letter-spacing:-.03em;margin-bottom:10px}
+h1 em{font-style:normal;color:var(--gold)}
+p.lead{color:var(--mut);margin-bottom:26px}
+.step{background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:20px;padding:22px 20px;margin-bottom:14px;text-align:left}
+.step b{display:flex;align-items:center;gap:10px;font:800 18px var(--f);margin-bottom:6px}
+.step b i{flex:none;width:30px;height:30px;border-radius:9px;background:var(--gold);color:#fff;display:grid;place-items:center;font:800 15px var(--h);font-style:normal}
+.step span{color:var(--mut);font-size:15.5px;display:block;margin-bottom:16px}
+.wa{display:flex;align-items:center;justify-content:center;gap:12px;background:#25d366;color:#06310f;border-radius:999px;padding:18px 22px;font:800 18px var(--f);box-shadow:0 14px 40px rgba(37,211,102,.4);transition:.2s}
+.wa:hover{transform:translateY(-2px);box-shadow:0 20px 50px rgba(37,211,102,.55)}
+.wa svg{width:26px}
+.dr{display:flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(180deg,#f0457f,#d11a5c);color:#fff;border-radius:999px;padding:18px 22px;font:800 18px var(--f);box-shadow:0 14px 40px rgba(216,27,96,.45);transition:.2s}
+.dr:hover{transform:translateY(-2px)}.dr svg{width:26px}
+a{text-decoration:none;color:inherit}
+.step .wa span,.step .dr span{display:inline;margin:0;color:inherit;font:800 18px var(--f)}
+.help{margin-top:18px;color:var(--mut);font-size:14px}
+</style>
+</head>
+<body>
+<main class="box">
+  <div class="ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></div>
+  <h1>Payment confirmed, <em>welcome!</em></h1>
+  <p class="lead">Thank you for your trust. Your eBook “Make &amp; Sell Homemade Ice Cream on a Small Budget” is delivered by the store. One last step to get the most out of it.</p>
+  <div class="step">
+    <b><i>1</i><span style="display:inline;margin:0">Join the private WhatsApp group</span></b>
+    <span>Ask your questions and get help as you put the eBook into practice.</span>
+    <a class="wa" href="https://chat.whatsapp.com/BAzB6hx2b6Q5p8JAc2VLUX?s=cl&amp;p=a&amp;iam=2" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.4L3 21z"/><path d="M9 9.5c0 3 2.500 5.500 5.500 5.500l1.200-1.300-1.800-.9-.9.7a4 4 0 0 1-1.800-1.800l.7-.9-.9-1.800L9 9.500z" fill="currentColor" stroke="none"/></svg>
+      <span>Join the WhatsApp group</span>
+    </a>
+  </div>
+  <p class="help">Any issue with your payment? Write to us in the group, with the e-mail address you used to pay.</p>
+</main>
+<script>
+(()=>{const PIXEL_ID="1348725874135442";
+ !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+ fbq('init',PIXEL_ID);fbq('track','PageView');try{if(!localStorage.getItem('icecream_purchase')){fbq('track','Purchase',{value:6216,currency:'XAF',content_name:'Homemade Ice Cream eBook',content_type:'product'});localStorage.setItem('icecream_purchase','1')}}catch(e){}
+})();
+</script>
+</body>
+</html>
