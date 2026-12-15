@@ -450,10 +450,10 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-buy]')){bought=
 // ===== Convertisseur de devises : prix de base en FCFA (XAF), taux en direct (open.er-api.com) avec repli =====
 (()=>{
  const BASE=5900,OLD=43700,KEY='clean_fx_cur',KEYR='clean_fx_rates';
- const CUR=[['XAF','Cameroon · Central Africa','FCFA',0,'cm'],['NGN','Nigeria','₦',0,'ng'],['GHS','Ghana','GH₵',2,'gh'],['KES','Kenya','KSh',0,'ke'],['EUR','Europe · Euro','€',2,'eu'],['USD','USA · US dollar','$',2,'us'],['GBP','UK · British pound','£',2,'gb'],['XOF','West Africa (UEMOA)','F CFA',0,'ci'],['ZAR','South Africa','R',0,'za'],['UGX','Uganda','USh',0,'ug'],['TZS','Tanzania','TSh',0,'tz'],['CAD','Canada','C$',2,'ca']];
- const FIRST=6;
+ const CUR=[['ZMW','Zambia','K',2,'zm'],['NGN','Nigeria','₦',0,'ng'],['GHS','Ghana','GH₵',2,'gh'],['KES','Kenya','KSh',0,'ke'],['UGX','Uganda','USh',0,'ug'],['TZS','Tanzania','TSh',0,'tz'],['SLE','Sierra Leone','Le',2,'sl'],['USD','USA · US dollar','$',2,'us'],['EUR','Europe · Euro','€',2,'eu'],['XAF','Cameroon · Central Africa','FCFA',0,'cm'],['GBP','UK · British pound','£',2,'gb'],['XOF','West Africa (UEMOA)','F CFA',0,'ci'],['ZAR','South Africa','R',0,'za'],['CAD','Canada','C$',2,'ca']];
+ const FIRST=9;
  // taux de repli (pour 1 FCFA) : NGN et GHS relevés sur la page de paiement de la boutique le 9 déc. 2026, les autres sur open.er-api.com le même jour
- let R={XAF:1,XOF:1,NGN:2.30967,GHS:0.019717,USD:0.001656,GBP:0.001273,EUR:0.001524,KES:0.215356,ZAR:0.028861,UGX:6.778458,TZS:4.385282,CAD:0.00236};
+ let R={ZMW:0.035899,SLE:0.038787,XAF:1,XOF:1,NGN:2.30967,GHS:0.019717,USD:0.001656,GBP:0.001273,EUR:0.001524,KES:0.215356,ZAR:0.028861,UGX:6.778458,TZS:4.385282,CAD:0.00236};
  let live=false,stamp='';
  const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
  const find=c=>CUR.find(x=>x[0]===c);
@@ -463,11 +463,12 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-buy]')){bought=
   if(/Accra/.test(tz)||/-GH\b/.test(lg))return'GHS';
   if(/Douala|Libreville|Bangui|Ndjamena|Brazzaville|Malabo/.test(tz)||/-CM\b/.test(lg))return'XAF';
   if(/Abidjan|Dakar|Bamako|Ouagadougou|Lome|Porto-Novo|Niamey/.test(tz))return'XOF';
+  if(/Lusaka/.test(tz)||/-ZM\b/.test(lg))return'ZMW';if(/Freetown/.test(tz)||/-SL\b/.test(lg))return'SLE';
   if(/Nairobi/.test(tz)||/-KE\b/.test(lg))return'KES';
   if(/Johannesburg/.test(tz)||/-ZA\b/.test(lg))return'ZAR';
   if(/Kampala/.test(tz))return'UGX';if(/Dar_es_Salaam/.test(tz))return'TZS';
   if(/-GB\b/.test(lg))return'GBP';if(/-US\b/.test(lg))return'USD';if(/-CA\b/.test(lg))return'CAD';
-  return'NGN';
+  return'USD';
  }
  let cur=get(KEY);if(!find(cur))cur=guess();
  const fmt=(v,c)=>{const d=find(c)[3];let x=v;if(d===0)x=(c==='XAF'||c==='XOF')?Math.round(v):v>=1000?Math.round(v/10)*10:Math.round(v);return new Intl.NumberFormat('en',{minimumFractionDigits:d,maximumFractionDigits:d}).format(x)};
